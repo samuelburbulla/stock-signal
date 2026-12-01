@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-01T04:34:18Z",
+  "updatedAt": "2026-12-01T10:02:40Z",
   "prevSignals": {
-    "MU": {
-      "price": 690.46,
-      "score": 90,
-      "verdictKey": "strong_buy",
-      "dipKey": "pullback",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
     "TSM": {
       "price": 365.37,
       "score": 89,
       "verdictKey": "strong_buy",
       "dipKey": "pullback",
       "valuationZone": "cheap",
+      "isFallingKnife": false
+    },
+    "MU": {
+      "price": 690.46,
+      "score": 89,
+      "verdictKey": "strong_buy",
+      "dipKey": "pullback",
+      "valuationZone": "fair",
       "isFallingKnife": false
     },
     "CRM": {
@@ -321,6 +321,14 @@
       "valuationZone": "fair",
       "isFallingKnife": false
     },
+    "NVDA": {
+      "price": 152.55,
+      "score": 57,
+      "verdictKey": "hold",
+      "dipKey": "falling_knife",
+      "valuationZone": "cheap",
+      "isFallingKnife": true
+    },
     "BRK-B": {
       "price": 574.12,
       "score": 57,
@@ -336,14 +344,6 @@
       "dipKey": "neutral",
       "valuationZone": "expensive",
       "isFallingKnife": false
-    },
-    "NVDA": {
-      "price": 152.55,
-      "score": 55,
-      "verdictKey": "hold",
-      "dipKey": "falling_knife",
-      "valuationZone": "cheap",
-      "isFallingKnife": true
     },
     "AAPL": {
       "price": 354.0,
