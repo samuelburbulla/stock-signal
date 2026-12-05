@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:53:45Z",
+  "updatedAt": "2026-12-05T02:58:10Z",
   "prevSignals": {
     "TSM": {
       "price": 358.41,
@@ -137,20 +137,20 @@
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
-    "AXP": {
-      "price": 309.04,
-      "score": 76,
-      "verdictKey": "buy",
-      "dipKey": "pullback",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
     "BAC": {
       "price": 46.8,
       "score": 76,
       "verdictKey": "buy",
       "dipKey": "prime_dip",
       "valuationZone": "fair",
+      "isFallingKnife": false
+    },
+    "AXP": {
+      "price": 309.04,
+      "score": 76,
+      "verdictKey": "buy",
+      "dipKey": "pullback",
+      "valuationZone": "cheap",
       "isFallingKnife": false
     },
     "BLK": {
@@ -251,7 +251,7 @@
     },
     "QCOM": {
       "price": 161.97,
-      "score": 63,
+      "score": 64,
       "verdictKey": "hold",
       "dipKey": "pullback",
       "valuationZone": "fair",
@@ -321,6 +321,14 @@
       "valuationZone": "fair",
       "isFallingKnife": false
     },
+    "NVDA": {
+      "price": 138.81,
+      "score": 57,
+      "verdictKey": "hold",
+      "dipKey": "falling_knife",
+      "valuationZone": "cheap",
+      "isFallingKnife": true
+    },
     "ORCL": {
       "price": 97.52,
       "score": 57,
@@ -353,14 +361,6 @@
       "valuationZone": "fair",
       "isFallingKnife": false
     },
-    "NVDA": {
-      "price": 138.81,
-      "score": 55,
-      "verdictKey": "hold",
-      "dipKey": "falling_knife",
-      "valuationZone": "cheap",
-      "isFallingKnife": true
-    },
     "JNJ": {
       "price": 268.29,
       "score": 52,
@@ -371,7 +371,7 @@
     },
     "HD": {
       "price": 356.79,
-      "score": 50,
+      "score": 49,
       "verdictKey": "hold",
       "dipKey": "neutral",
       "valuationZone": "expensive",
