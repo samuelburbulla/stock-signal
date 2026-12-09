@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:36:07Z",
+  "updatedAt": "2026-12-09T05:58:07Z",
   "prevSignals": {
     "TSM": {
       "price": 337.64,
@@ -33,14 +33,6 @@
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
-    "ADBE": {
-      "price": 220.58,
-      "score": 83,
-      "verdictKey": "strong_buy",
-      "dipKey": "pullback",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
     "NFLX": {
       "price": 59.46,
       "score": 83,
@@ -59,6 +51,14 @@
     },
     "ASML": {
       "price": 1329.57,
+      "score": 82,
+      "verdictKey": "strong_buy",
+      "dipKey": "pullback",
+      "valuationZone": "cheap",
+      "isFallingKnife": false
+    },
+    "ADBE": {
+      "price": 220.58,
       "score": 82,
       "verdictKey": "strong_buy",
       "dipKey": "pullback",
