@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:02:05Z",
+  "updatedAt": "2026-12-11T10:58:56Z",
   "prevSignals": {
     "TSM": {
       "price": 324.26,
@@ -25,19 +25,19 @@
       "valuationZone": "fair",
       "isFallingKnife": false
     },
+    "AVGO": {
+      "price": 322.66,
+      "score": 87,
+      "verdictKey": "strong_buy",
+      "dipKey": "pullback",
+      "valuationZone": "cheap",
+      "isFallingKnife": false
+    },
     "MSFT": {
       "price": 441.6,
       "score": 86,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
-    "AVGO": {
-      "price": 322.66,
-      "score": 86,
-      "verdictKey": "strong_buy",
-      "dipKey": "pullback",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
