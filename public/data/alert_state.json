@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:59:11Z",
+  "updatedAt": "2026-12-12T11:18:00Z",
   "prevSignals": {
     "TSM": {
       "price": 330.97,
@@ -377,16 +377,16 @@
       "valuationZone": "expensive",
       "isFallingKnife": false
     },
-    "SHOP": {
-      "price": 161.28,
+    "PLTR": {
+      "price": 179.83,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "neutral",
       "valuationZone": "expensive",
       "isFallingKnife": false
     },
-    "PLTR": {
-      "price": 179.83,
+    "SHOP": {
+      "price": 161.28,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "neutral",
