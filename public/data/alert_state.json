@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T15:32:19Z",
+  "updatedAt": "2026-12-16T06:55:47Z",
   "prevSignals": {
     "TSM": {
-      "price": 319.33,
+      "price": 317.41,
       "score": 93,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
@@ -10,47 +10,47 @@
       "isFallingKnife": false
     },
     "AVGO": {
-      "price": 353.13,
+      "price": 349.95,
       "score": 88,
       "verdictKey": "strong_buy",
       "dipKey": "neutral",
       "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
-    "CRM": {
-      "price": 162.52,
-      "score": 88,
-      "verdictKey": "strong_buy",
-      "dipKey": "prime_dip",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
-    "MU": {
-      "price": 761.2,
-      "score": 87,
-      "verdictKey": "strong_buy",
-      "dipKey": "neutral",
-      "valuationZone": "fair",
       "isFallingKnife": false
     },
     "CVX": {
-      "price": 194.8,
-      "score": 87,
+      "price": 191.42,
+      "score": 88,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
     "MSFT": {
-      "price": 429.93,
+      "price": 422.28,
+      "score": 87,
+      "verdictKey": "strong_buy",
+      "dipKey": "prime_dip",
+      "valuationZone": "cheap",
+      "isFallingKnife": false
+    },
+    "MU": {
+      "price": 743.26,
+      "score": 87,
+      "verdictKey": "strong_buy",
+      "dipKey": "neutral",
+      "valuationZone": "fair",
+      "isFallingKnife": false
+    },
+    "ADBE": {
+      "price": 198.12,
       "score": 86,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
-    "ADBE": {
-      "price": 198.84,
+    "XOM": {
+      "price": 146.63,
       "score": 86,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
@@ -58,31 +58,15 @@
       "isFallingKnife": false
     },
     "TMUS": {
-      "price": 157.28,
+      "price": 155.86,
       "score": 85,
-      "verdictKey": "strong_buy",
-      "dipKey": "prime_dip",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
-    "XOM": {
-      "price": 149.19,
-      "score": 85,
-      "verdictKey": "strong_buy",
-      "dipKey": "prime_dip",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
-    "GS": {
-      "price": 773.91,
-      "score": 84,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
     "ASML": {
-      "price": 1289.87,
+      "price": 1271.99,
       "score": 83,
       "verdictKey": "strong_buy",
       "dipKey": "pullback",
@@ -90,7 +74,7 @@
       "isFallingKnife": false
     },
     "NFLX": {
-      "price": 58.13,
+      "price": 58.57,
       "score": 83,
       "verdictKey": "strong_buy",
       "dipKey": "pullback",
@@ -98,55 +82,55 @@
       "isFallingKnife": false
     },
     "MS": {
-      "price": 159.49,
+      "price": 158.24,
       "score": 83,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
-    "ORCL": {
-      "price": 107.88,
-      "score": 82,
-      "verdictKey": "strong_buy",
-      "dipKey": "pullback",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
-    "BLK": {
-      "price": 1069.2,
-      "score": 82,
+    "GS": {
+      "price": 773.76,
+      "score": 83,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
     "META": {
-      "price": 668.58,
-      "score": 81,
+      "price": 657.72,
+      "score": 82,
       "verdictKey": "strong_buy",
       "dipKey": "neutral",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
-    "NOW": {
-      "price": 77.33,
-      "score": 81,
+    "ORCL": {
+      "price": 108.32,
+      "score": 82,
+      "verdictKey": "strong_buy",
+      "dipKey": "pullback",
+      "valuationZone": "cheap",
+      "isFallingKnife": false
+    },
+    "AXP": {
+      "price": 289.59,
+      "score": 82,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
-    "AXP": {
-      "price": 295.12,
-      "score": 81,
+    "BLK": {
+      "price": 1061.13,
+      "score": 82,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
     "CAT": {
-      "price": 534.05,
+      "price": 528.5,
       "score": 81,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
@@ -154,7 +138,7 @@
       "isFallingKnife": false
     },
     "GOOGL": {
-      "price": 266.37,
+      "price": 262.57,
       "score": 80,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
@@ -162,7 +146,7 @@
       "isFallingKnife": false
     },
     "UBER": {
-      "price": 58.49,
+      "price": 57.61,
       "score": 80,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
@@ -170,63 +154,63 @@
       "isFallingKnife": false
     },
     "JPM": {
-      "price": 290.93,
+      "price": 290.41,
       "score": 79,
       "verdictKey": "strong_buy",
       "dipKey": "prime_dip",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
-    "BAC": {
-      "price": 44.05,
-      "score": 77,
-      "verdictKey": "buy",
-      "dipKey": "prime_dip",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
     "SAP": {
-      "price": 196.62,
+      "price": 195.32,
       "score": 76,
       "verdictKey": "buy",
       "dipKey": "prime_dip",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
+    "BAC": {
+      "price": 44.21,
+      "score": 76,
+      "verdictKey": "buy",
+      "dipKey": "prime_dip",
+      "valuationZone": "cheap",
+      "isFallingKnife": false
+    },
     "LLY": {
-      "price": 1359.65,
-      "score": 75,
+      "price": 1347.48,
+      "score": 76,
       "verdictKey": "buy",
       "dipKey": "pullback",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
-    "AMD": {
-      "price": 409.52,
-      "score": 73,
-      "verdictKey": "buy",
-      "dipKey": "pullback",
-      "valuationZone": "cheap",
-      "isFallingKnife": false
-    },
     "SPGI": {
-      "price": 444.16,
-      "score": 73,
+      "price": 439.46,
+      "score": 74,
       "verdictKey": "buy",
       "dipKey": "prime_dip",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
+    "AMD": {
+      "price": 415.79,
+      "score": 73,
+      "verdictKey": "buy",
+      "dipKey": "pullback",
+      "valuationZone": "cheap",
+      "isFallingKnife": false
+    },
     "DIS": {
-      "price": 131.83,
+      "price": 129.72,
       "score": 72,
       "verdictKey": "buy",
-      "dipKey": "neutral",
+      "dipKey": "overheated",
       "valuationZone": "cheap",
       "isFallingKnife": false
     },
     "ABBV": {
-      "price": 284.74,
+      "price": 280.53,
       "score": 72,
       "verdictKey": "buy",
       "dipKey": "pullback",
@@ -234,31 +218,31 @@
       "isFallingKnife": false
     },
     "NVO": {
-      "price": 39.26,
+      "price": 39.89,
       "score": 72,
+      "verdictKey": "buy",
+      "dipKey": "pullback",
+      "valuationZone": "fair",
+      "isFallingKnife": false
+    },
+    "V": {
+      "price": 417.06,
+      "score": 71,
       "verdictKey": "buy",
       "dipKey": "pullback",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
     "MRK": {
-      "price": 135.76,
-      "score": 72,
-      "verdictKey": "buy",
-      "dipKey": "prime_dip",
-      "valuationZone": "fair",
-      "isFallingKnife": false
-    },
-    "V": {
-      "price": 424.1,
-      "score": 70,
+      "price": 135.94,
+      "score": 69,
       "verdictKey": "buy",
       "dipKey": "pullback",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
     "QCOM": {
-      "price": 147.84,
+      "price": 145.98,
       "score": 68,
       "verdictKey": "buy",
       "dipKey": "pullback",
@@ -266,7 +250,7 @@
       "isFallingKnife": false
     },
     "MA": {
-      "price": 649.08,
+      "price": 639.88,
       "score": 68,
       "verdictKey": "buy",
       "dipKey": "pullback",
@@ -274,15 +258,15 @@
       "isFallingKnife": false
     },
     "AMZN": {
-      "price": 255.39,
-      "score": 65,
+      "price": 250.87,
+      "score": 66,
       "verdictKey": "buy",
       "dipKey": "pullback",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
     "SPY": {
-      "price": 695.52,
+      "price": 688.57,
       "score": 64,
       "verdictKey": "hold",
       "dipKey": "pullback",
@@ -290,7 +274,7 @@
       "isFallingKnife": false
     },
     "UNH": {
-      "price": 339.58,
+      "price": 337.76,
       "score": 64,
       "verdictKey": "hold",
       "dipKey": "pullback",
@@ -298,55 +282,55 @@
       "isFallingKnife": false
     },
     "PEP": {
-      "price": 137.86,
+      "price": 137.36,
       "score": 62,
       "verdictKey": "hold",
       "dipKey": "pullback",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
-    "SPCX": {
-      "price": 148.41,
-      "score": 61,
-      "verdictKey": "hold",
-      "dipKey": "neutral",
-      "valuationZone": "fair",
-      "isFallingKnife": false
-    },
-    "BRK-B": {
-      "price": 555.48,
+    "ISRG": {
+      "price": 401.79,
       "score": 61,
       "verdictKey": "hold",
       "dipKey": "pullback",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
-    "ISRG": {
-      "price": 408.22,
-      "score": 61,
+    "AAPL": {
+      "price": 327.68,
+      "score": 60,
       "verdictKey": "hold",
       "dipKey": "pullback",
       "valuationZone": "expensive",
       "isFallingKnife": false
     },
-    "MCD": {
-      "price": 284.65,
+    "SPCX": {
+      "price": 149.25,
       "score": 60,
       "verdictKey": "hold",
       "dipKey": "neutral",
       "valuationZone": "fair",
       "isFallingKnife": false
     },
-    "AAPL": {
-      "price": 329.35,
-      "score": 59,
+    "BRK-B": {
+      "price": 554.25,
+      "score": 60,
       "verdictKey": "hold",
       "dipKey": "pullback",
-      "valuationZone": "expensive",
+      "valuationZone": "fair",
+      "isFallingKnife": false
+    },
+    "MCD": {
+      "price": 282.71,
+      "score": 59,
+      "verdictKey": "hold",
+      "dipKey": "neutral",
+      "valuationZone": "fair",
       "isFallingKnife": false
     },
     "KO": {
-      "price": 93.46,
+      "price": 93.33,
       "score": 59,
       "verdictKey": "hold",
       "dipKey": "pullback",
@@ -354,7 +338,23 @@
       "isFallingKnife": false
     },
     "NVDA": {
-      "price": 120.84,
+      "price": 119.22,
+      "score": 57,
+      "verdictKey": "hold",
+      "dipKey": "falling_knife",
+      "valuationZone": "cheap",
+      "isFallingKnife": true
+    },
+    "NOW": {
+      "price": 77.27,
+      "score": 57,
+      "verdictKey": "hold",
+      "dipKey": "falling_knife",
+      "valuationZone": "cheap",
+      "isFallingKnife": true
+    },
+    "CRM": {
+      "price": 161.1,
       "score": 57,
       "verdictKey": "hold",
       "dipKey": "falling_knife",
@@ -362,7 +362,7 @@
       "isFallingKnife": true
     },
     "JNJ": {
-      "price": 256.43,
+      "price": 255.67,
       "score": 55,
       "verdictKey": "hold",
       "dipKey": "pullback",
@@ -370,7 +370,7 @@
       "isFallingKnife": false
     },
     "SPOT": {
-      "price": 607.78,
+      "price": 612.82,
       "score": 54,
       "verdictKey": "hold",
       "dipKey": "pullback",
@@ -378,23 +378,23 @@
       "isFallingKnife": false
     },
     "HD": {
-      "price": 335.36,
+      "price": 330.34,
       "score": 54,
       "verdictKey": "hold",
       "dipKey": "pullback",
       "valuationZone": "expensive",
       "isFallingKnife": false
     },
-    "PLTR": {
-      "price": 179.31,
+    "SHOP": {
+      "price": 168.52,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "neutral",
       "valuationZone": "expensive",
       "isFallingKnife": false
     },
-    "SHOP": {
-      "price": 170.68,
+    "PLTR": {
+      "price": 177.96,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "neutral",
@@ -402,7 +402,7 @@
       "isFallingKnife": false
     },
     "INTC": {
-      "price": 51.86,
+      "price": 51.32,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "falling_knife",
@@ -410,7 +410,7 @@
       "isFallingKnife": false
     },
     "COST": {
-      "price": 1026.06,
+      "price": 1011.81,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "falling_knife",
@@ -418,7 +418,7 @@
       "isFallingKnife": false
     },
     "WMT": {
-      "price": 122.18,
+      "price": 120.36,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "falling_knife",
@@ -426,7 +426,7 @@
       "isFallingKnife": false
     },
     "SBUX": {
-      "price": 103.77,
+      "price": 102.9,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "neutral",
@@ -434,7 +434,7 @@
       "isFallingKnife": false
     },
     "GE": {
-      "price": 332.8,
+      "price": 329.15,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "neutral",
@@ -442,7 +442,7 @@
       "isFallingKnife": false
     },
     "ANT": {
-      "price": 129.93,
+      "price": 129.22,
       "score": 42,
       "verdictKey": "avoid",
       "dipKey": "neutral",
@@ -450,7 +450,7 @@
       "isFallingKnife": false
     },
     "NKE": {
-      "price": 34.13,
+      "price": 33.8,
       "score": 40,
       "verdictKey": "avoid",
       "dipKey": "neutral",
@@ -458,8 +458,8 @@
       "isFallingKnife": false
     },
     "TSLA": {
-      "price": 370.65,
-      "score": 39,
+      "price": 366.18,
+      "score": 40,
       "verdictKey": "avoid",
       "dipKey": "neutral",
       "valuationZone": "expensive",
