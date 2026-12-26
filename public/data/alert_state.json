@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:39:17Z",
+  "updatedAt": "2026-12-26T01:26:57Z",
   "prevSignals": {
     "MU": {
       "price": 760.19,
@@ -281,6 +281,14 @@
       "valuationZone": "fair",
       "isFallingKnife": false
     },
+    "SPCX": {
+      "price": 155.15,
+      "score": 61,
+      "verdictKey": "hold",
+      "dipKey": "neutral",
+      "valuationZone": "fair",
+      "isFallingKnife": false
+    },
     "AMD": {
       "price": 481.1,
       "score": 61,
@@ -311,14 +319,6 @@
       "verdictKey": "hold",
       "dipKey": "neutral",
       "valuationZone": "fair",
-      "isFallingKnife": false
-    },
-    "SPCX": {
-      "price": 155.15,
-      "score": 59,
-      "verdictKey": "hold",
-      "dipKey": "neutral",
-      "valuationZone": "expensive",
       "isFallingKnife": false
     },
     "MCD": {
@@ -417,16 +417,16 @@
       "valuationZone": "expensive",
       "isFallingKnife": false
     },
-    "SBUX": {
-      "price": 106.66,
+    "WMT": {
+      "price": 124.71,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "neutral",
       "valuationZone": "expensive",
       "isFallingKnife": false
     },
-    "WMT": {
-      "price": 124.71,
+    "SBUX": {
+      "price": 106.66,
       "score": 43,
       "verdictKey": "avoid",
       "dipKey": "neutral",
